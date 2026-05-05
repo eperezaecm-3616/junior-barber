@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junior Barber — Premium Barbershop | Phoenix, AZ</title>
+<meta name="description" content="Junior Barber — Premium barbershop experience in Phoenix, AZ. VIP services, hot towel, facial massage, and luxury grooming.">
+<meta property="og:title" content="Junior Barber — Premium Barbershop">
+<meta property="og:description" content="Luxury grooming experience in Phoenix, AZ. VIP services and premium treatments.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+<div class="preloader-inner">
+<div class="preloader-line"></div>
+<p>JUNIOR BARBER</p>
+</div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"></div>
+
+<!-- Navigation -->
+<header class="header" id="header">
+<div class="header-inner">
+<a href="#" class="logo" data-page="home">
+<div class="logo-icon"><span class="logo-scissors">✂</span></div>
+<div class="logo-names">
+<span class="logo-label">PREMIUM BARBERSHOP</span>
+<span class="logo-name">JUNIOR BARBER</span>
+</div>
+</a>
+<nav class="nav-desktop">
+<a href="#" data-page="services" class="nav-page-link">Services</a>
+<a href="#" data-page="gallery" class="nav-page-link">Gallery</a>
+<a href="#" data-page="products" class="nav-page-link">Products</a>
+<a href="#" data-page="about" class="nav-page-link">About</a>
+<a href="#" data-page="contact" class="nav-page-link">Contact</a>
+<a href="https://app.barberjuniorphx.com/book/centro" class="nav-cta">Book Now</a>
+</nav>
+<button class="menu-trigger" id="menuTrigger" aria-label="Open menu">
+<span></span><span></span>
+</button>
+</div>
+</header>
+
+<!-- Fullscreen Menu -->
+<div class="fullscreen-menu" id="fullscreenMenu">
+<div class="menu-bg"></div>
+<nav class="menu-nav">
+<a href="#" data-page="home" class="menu-link nav-page-link" data-index="00">Home</a>
+<a href="#" data-page="services" class="menu-link nav-page-link" data-index="01">Services</a>
+<a href="#" data-page="gallery" class="menu-link nav-page-link" data-index="02">Gallery</a>
+<a href="#" data-page="products" class="menu-link nav-page-link" data-index="03">Products</a>
+<a href="#" data-page="about" class="menu-link nav-page-link" data-index="04">About</a>
+<a href="#" data-page="contact" class="menu-link nav-page-link" data-index="05">Contact</a>
+<a href="https://app.barberjuniorphx.com/book/centro" class="menu-link" data-index="06">Book Now</a>
+</nav>
+<div class="menu-footer">
+<a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://app.barberjuniorphx.com/book/centro">Book Online</a>
+</div>
+</div>
+
+
+<!-- ============================== -->
+<!-- PAGE: HOME (visible by default) -->
+<!-- ============================== -->
+<main class="page page--home active" id="page-home">
+
+<!-- Hero -->
+<section class="hero">
+<div class="hero-slider" id="heroSlider">
+<div class="hero-slide active">
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1600&q=80" alt="Premium barbershop tools" loading="eager">
+</div>
+<div class="hero-slide">
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600&q=80" alt="Barber at work" loading="lazy">
+</div>
+<div class="hero-slide">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1600&q=80" alt="Premium haircut" loading="lazy">
+</div>
+<div class="hero-slide">
+<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=1600&q=80" alt="Luxury barbershop interior" loading="lazy">
+</div>
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="hero-tag">
+<span class="line"></span>
+<span>PHOENIX, AZ</span>
+</div>
+<h1 class="hero-title">
+<span class="title-line"><span>The Art of</span></span>
+<span class="title-line"><span><em>Premium</em></span></span>
+<span class="title-line"><span>Grooming</span></span>
+</h1>
+<p class="hero-sub">VIP Services &bull; Hot Towel &bull; Facial Massage &bull; Luxury Experience</p>
+<div class="hero-cta">
+<a href="https://app.barberjuniorphx.com/book/centro" class="btn-primary">Book Appointment</a>
+</div>
+</div>
+<div class="hero-scroll">
+<span class="scroll-text">Scroll</span>
+<span class="scroll-line"></span>
+</div>
+<div class="hero-stats">
+<div class="stat"><span class="stat-num">5.0</span><span class="stat-label">★ 39 Reviews</span></div>
+<div class="stat"><span class="stat-num">VIP</span><span class="stat-label">Experience</span></div>
+</div>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-section">
+<div class="marquee-track">
+<span>Haircuts &bull; Beard Lineup &bull; VIP Service &bull; Hot Towel &bull; Facial Massage &bull; Steamer &bull; Premium Products &bull; Haircuts &bull; Beard Lineup &bull; VIP Service &bull; Hot Towel &bull; Facial Massage &bull; Steamer &bull; Premium Products &bull;</span>
+</div>
+</div>
+
+<!-- Featured Services + Video -->
+<section class="home-services">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Featured</span>
+<h2 class="section-title">Signature<br><em>Services</em></h2>
+</div>
+<div class="home-featured-layout">
+<div class="home-featured-services">
+<div class="service-card featured">
+<span class="service-badge">POPULAR</span>
+<span class="service-num">01</span>
+<h3>V.I.P. Service</h3>
+<p>Haircut only — includes steamer, hot towel &amp; facial massage with exfoliating face scrub. Plus peel-off mask and eye pads collagen.</p>
+<div class="service-meta">
+<span class="service-time">1h 45min</span>
+<span class="service-price">$80</span>
+</div>
+<a href="https://app.barberjuniorphx.com/book/centro" class="arrow-link"><span>Book Now</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-card featured">
+<span class="service-badge">SUPREME</span>
+<span class="service-num">02</span>
+<h3>V.I.P. Supreme</h3>
+<p>Haircut and beard lineup — includes steamer, hot towel &amp; facial massage with exfoliating face scrub. Plus peel-off mask and eye pads collagen.</p>
+<div class="service-meta">
+<span class="service-time">2h</span>
+<span class="service-price">$100</span>
+</div>
+<a href="https://app.barberjuniorphx.com/book/centro" class="arrow-link"><span>Book Now</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="home-services-cta">
+<a href="#" data-page="services" class="arrow-link nav-page-link"><span>View All Services</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+<div class="home-featured-video">
+<div class="video-carousel" id="videoCarousel">
+<button class="video-arrow video-arrow--up" id="videoArrowUp" aria-label="Previous video">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+<div class="video-carousel-track">
+<div class="video-slide active">
+<video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80">
+<source src="videos/shop-tour.mp4" type="video/mp4">
+</video>
+<span class="video-slide-label">Shop Tour</span>
+</div>
+<div class="video-slide">
+<video muted loop playsinline poster="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80">
+<source src="videos/vip-service.mp4" type="video/mp4">
+</video>
+<span class="video-slide-label">VIP Service</span>
+</div>
+<div class="video-slide">
+<video muted loop playsinline poster="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80">
+<source src="videos/beard-work.mp4" type="video/mp4">
+</video>
+<span class="video-slide-label">Beard Work</span>
+</div>
+<div class="video-slide">
+<video muted loop playsinline poster="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=800&q=80">
+<source src="videos/the-experience.mp4" type="video/mp4">
+</video>
+<span class="video-slide-label">The Experience</span>
+</div>
+</div>
+<button class="video-arrow video-arrow--down" id="videoArrowDown" aria-label="Next video">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="video-dots" id="videoDots">
+<span class="video-dot active"></span>
+<span class="video-dot"></span>
+<span class="video-dot"></span>
+<span class="video-dot"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials-section">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Client Words</span>
+</div>
+<div class="testimonials-slider" id="testimonialsSlider">
+<div class="testimonial active">
+<p class="testimonial-text">"He's a perfectionist!!! Great job Junior!"</p>
+<span class="testimonial-author">— Ivan L.</span>
+</div>
+<div class="testimonial">
+<p class="testimonial-text">"Excelente el mejor barbero del mundo"</p>
+<span class="testimonial-author">— Luis C.</span>
+</div>
+<div class="testimonial">
+<p class="testimonial-text">"Consistently Great 💯"</p>
+<span class="testimonial-author">— George H.</span>
+</div>
+<div class="testimonial">
+<p class="testimonial-text">"Great service"</p>
+<span class="testimonial-author">— Jorge F.</span>
+</div>
+</div>
+<div class="testimonial-dots" id="testimonialDots"></div>
+</div>
+</section>
+
+<!-- Home CTA -->
+<section class="home-cta">
+<div class="container">
+<div class="home-cta-inner">
+<h2 class="section-title">Ready for the<br><em>Premium Experience?</em></h2>
+<p>Book your appointment today and discover why clients keep coming back.</p>
+<a href="https://app.barberjuniorphx.com/book/centro" class="btn-primary">Book Now</a>
+</div>
+</div>
+</section>
+
+</main>
+
+
+<!-- ============================== -->
+<!-- PAGE: SERVICES                 -->
+<!-- ============================== -->
+<main class="page page--services" id="page-services">
+<section class="page-hero" data-hero-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=1600&q=80">
+<div class="page-hero-bg"></div>
+<div class="page-hero-img"></div>
+<div class="page-hero-overlay"></div>
+<div class="container">
+<span class="section-tag">01 / Services</span>
+<h2 class="page-hero-title">Premium<br><em>Services</em></h2>
+<p class="page-hero-sub">Every service includes a luxury experience tailored to perfection. By appointment only.</p>
+</div>
+</section>
+
+<section class="services-section">
+<div class="container">
+<div class="services-list">
+
+<div class="service-row featured" data-service="vip">
+<div class="service-row-main">
+<span class="service-num">01</span>
+<div class="service-row-name">
+<h3>V.I.P. Service</h3>
+<span class="service-tag">POPULAR</span>
+</div>
+<span class="service-time">1h 45min</span>
+<span class="service-price">$80</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book VIP Service"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Haircut only — includes steamer, hot towel &amp; facial massage with exfoliating face scrub. Plus peel-off mask and eye pads collagen. Eyebrows lineup included.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80"><span class="include-icon">✂</span><span>Precision Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=800&q=80"><span class="include-icon">S</span><span>Steamer</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?w=800&q=80"><span class="include-icon">T</span><span>Hot Towel</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800&q=80"><span class="include-icon">M</span><span>Facial Massage</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80"><span class="include-icon">E</span><span>Exfoliating Scrub</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800&q=80"><span class="include-icon">P</span><span>Peel-Off Mask</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80"><span class="include-icon">C</span><span>Eye Pads Collagen</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80"><span class="include-icon">★</span><span>Eyebrows Lineup</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row featured" data-service="supreme">
+<div class="service-row-main">
+<span class="service-num">02</span>
+<div class="service-row-name">
+<h3>V.I.P. Supreme</h3>
+<span class="service-tag">SUPREME</span>
+</div>
+<span class="service-time">2h</span>
+<span class="service-price">$100</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book VIP Supreme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Haircut and beard lineup — includes steamer, hot towel &amp; facial massage with exfoliating face scrub. Plus peel-off mask and eye pads collagen. Eyebrows included.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80"><span class="include-icon">✂</span><span>Precision Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80"><span class="include-icon">B</span><span>Beard Lineup</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=800&q=80"><span class="include-icon">S</span><span>Steamer</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?w=800&q=80"><span class="include-icon">T</span><span>Hot Towel</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800&q=80"><span class="include-icon">M</span><span>Facial Massage</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80"><span class="include-icon">E</span><span>Exfoliating Scrub</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800&q=80"><span class="include-icon">P</span><span>Peel-Off Mask</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80"><span class="include-icon">C</span><span>Eye Pads Collagen</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80"><span class="include-icon">★</span><span>Eyebrows Lineup</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row" data-service="haircut">
+<div class="service-row-main">
+<span class="service-num">03</span>
+<div class="service-row-name"><h3>Haircut Only</h3></div>
+<span class="service-time">1h</span>
+<span class="service-price">$50</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book Haircut"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Clean, precise haircut with expert technique. Enhancement on request.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80"><span class="include-icon">✂</span><span>Precision Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1585751119414-ef2636f8aede?w=800&q=80"><span class="include-icon">E</span><span>Premium Products</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"><span class="include-icon">F</span><span>Styling &amp; Finish</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row" data-service="haircut-beard">
+<div class="service-row-main">
+<span class="service-num">04</span>
+<div class="service-row-name"><h3>Haircut &amp; Beard</h3></div>
+<span class="service-time">1h 30min</span>
+<span class="service-price">$70</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book Haircut and Beard"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Complete haircut and beard lineup along with shaping and trimming.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80"><span class="include-icon">✂</span><span>Precision Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80"><span class="include-icon">B</span><span>Beard Lineup</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=800&q=80"><span class="include-icon">G</span><span>Beard Shaping</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"><span class="include-icon">F</span><span>Styling &amp; Finish</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row" data-service="special">
+<div class="service-row-main">
+<span class="service-num">05</span>
+<div class="service-row-name"><h3>Haircut Special</h3></div>
+<span class="service-time">1h 15min</span>
+<span class="service-price">$60</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book Haircut Special"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Full haircut along with mustache/goatee or eyebrows. Enhancement on request.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80"><span class="include-icon">✂</span><span>Precision Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=800&q=80"><span class="include-icon">G</span><span>Mustache/Goatee</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80"><span class="include-icon">★</span><span>OR Eyebrows</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"><span class="include-icon">F</span><span>Styling &amp; Finish</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row" data-service="beard-supreme">
+<div class="service-row-main">
+<span class="service-num">06</span>
+<div class="service-row-name"><h3>Beard Supreme</h3></div>
+<span class="service-time">2h</span>
+<span class="service-price">$80</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book Beard Supreme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Full haircut along with beard lineup and painted design. Eyebrow lineup included.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=80"><span class="include-icon">✂</span><span>Precision Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80"><span class="include-icon">B</span><span>Beard Lineup</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=800&q=80"><span class="include-icon">D</span><span>Painted Design</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80"><span class="include-icon">★</span><span>Eyebrows Lineup</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"><span class="include-icon">F</span><span>Styling &amp; Finish</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row" data-service="kids">
+<div class="service-row-main">
+<span class="service-num">07</span>
+<div class="service-row-name"><h3>Kid's Haircut</h3></div>
+<span class="service-time">1h</span>
+<span class="service-price">$45</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book Kids Haircut"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Haircut service for kids under 12 years old.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1585747860019-8e8ef8b9c4c0?w=800&q=80"><span class="include-icon">✂</span><span>Kid's Haircut</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"><span class="include-icon">F</span><span>Styling &amp; Finish</span></div>
+</div>
+</div>
+</div>
+
+<div class="service-row" data-service="beard-lineup">
+<div class="service-row-main">
+<span class="service-num">08</span>
+<div class="service-row-name"><h3>Beard Lineup</h3></div>
+<span class="service-time">45min</span>
+<span class="service-price">$40</span>
+<a href="https://app.barberjuniorphx.com/book/centro" class="service-book" aria-label="Book Beard Lineup"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+<div class="service-row-expand">
+<p>Beard lineup and hair lineup — no haircut. Sharp, clean, and perfectly shaped.</p>
+<div class="includes-grid">
+<div class="include-item" data-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80"><span class="include-icon">B</span><span>Beard Lineup</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=800&q=80"><span class="include-icon">H</span><span>Hair Lineup</span></div>
+<div class="include-item" data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=800&q=80"><span class="include-icon">F</span><span>Shaping &amp; Finish</span></div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="hours-section">
+<div class="container">
+<div class="hours-booking-notice">
+<div class="booking-notice-icon">📅</div>
+<p>Junior Barber operates exclusively by appointment. No walk-ins — every client gets dedicated, unrushed time for a premium experience.</p>
+</div>
+<div class="hours-policy">
+<h4>Cancellation Policy</h4>
+<p>Please provide at least 24 hours notice for cancellations. Late cancellations or no-shows may be subject to a fee. We respect your time — please respect ours.</p>
+</div>
+</div>
+</section>
+</main>
+
+
+<!-- ============================== -->
+<!-- PAGE: GALLERY                  -->
+<!-- ============================== -->
+<main class="page page--gallery" id="page-gallery">
+<section class="page-hero" data-hero-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600&q=80">
+<div class="page-hero-bg"></div>
+<div class="page-hero-img"></div>
+<div class="page-hero-overlay"></div>
+<div class="container">
+<span class="section-tag">02 / Gallery</span>
+<h2 class="page-hero-title">Featured<br><em>Work</em></h2>
+<p class="page-hero-sub">Precision cuts and premium grooming — see the results. Follow <a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">@juniorbarber_</a> for more.</p>
+</div>
+</section>
+
+<section class="gallery-section">
+<div class="container">
+
+<!-- Gallery Tabs -->
+<div class="gallery-tabs">
+<button class="gallery-tab active" data-filter="all">All</button>
+<button class="gallery-tab" data-filter="featured">⭐ Featured</button>
+<button class="gallery-tab" data-filter="vip">VIP Service</button>
+<button class="gallery-tab" data-filter="haircut">Haircuts</button>
+<button class="gallery-tab" data-filter="beard">Beard Work</button>
+<button class="gallery-tab" data-filter="kids">Kids</button>
+</div>
+
+<!-- Gallery Grid -->
+<div class="gallery-filtered-grid">
+
+<!-- Featured -->
+<div class="gallery-card" data-category="featured vip">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80" alt="VIP haircut service" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">VIP Service</span><h4>The Premium Experience</h4></div>
+</div>
+
+<div class="gallery-card" data-category="featured haircut">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80" alt="Clean fade haircut" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">Haircut</span><h4>Clean Fade</h4></div>
+</div>
+
+<div class="gallery-card" data-category="featured beard">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&q=80" alt="Beard lineup and trim" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">Beard Work</span><h4>Sharp Lineup</h4></div>
+</div>
+
+<!-- VIP -->
+<div class="gallery-card" data-category="vip">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?w=600&q=80" alt="Hot towel treatment" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">VIP Service</span><h4>Hot Towel Treatment</h4></div>
+</div>
+
+<div class="gallery-card" data-category="vip">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600&q=80" alt="Facial massage" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">VIP Service</span><h4>Facial Massage</h4></div>
+</div>
+
+<!-- Haircuts -->
+<div class="gallery-card" data-category="haircut">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=600&q=80" alt="Precision haircut" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">Haircut</span><h4>Precision Cut</h4></div>
+</div>
+
+<div class="gallery-card" data-category="haircut">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=600&q=80" alt="Textured crop haircut" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">Haircut</span><h4>Textured Crop</h4></div>
+</div>
+
+<!-- Beard -->
+<div class="gallery-card" data-category="beard">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=600&q=80" alt="Beard shaping" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">Beard Work</span><h4>Beard Shaping</h4></div>
+</div>
+
+<!-- Kids -->
+<div class="gallery-card" data-category="kids">
+<div class="gallery-card-img"><img src="https://images.unsplash.com/photo-1585747860019-8e8ef8b9c4c0?w=600&q=80" alt="Kid's haircut" loading="lazy"></div>
+<div class="gallery-card-info"><span class="gallery-card-cat">Kids</span><h4>Kid's Cut</h4></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- Instagram CTA -->
+<section class="ig-cta-section">
+<div class="container">
+<div class="ig-cta">
+<span class="section-tag">Follow the work</span>
+<h3>See more on <a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer">@juniorbarber_</a></h3>
+<p>Real cuts, real clients, real results — updated daily on Instagram.</p>
+<a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer" class="btn-primary">Follow on Instagram</a>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ============================== -->
+<!-- PAGE: ABOUT                    -->
+<!-- ============================== -->
+<main class="page page--about" id="page-about">
+<section class="page-hero" data-hero-img="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=1600&q=80">
+<div class="page-hero-bg"></div>
+<div class="page-hero-img"></div>
+<div class="page-hero-overlay"></div>
+<div class="container">
+<span class="section-tag">03 / About</span>
+<h2 class="page-hero-title">The Barber<br><em>Behind the Chair</em></h2>
+<p class="page-hero-sub">Passion, precision, and a premium experience every time.</p>
+</div>
+</section>
+
+<section class="about-section">
+<div class="container">
+<div class="about-grid">
+<div class="about-left">
+<blockquote>"Every haircut is an opportunity to make someone feel like the best version of themselves."</blockquote>
+</div>
+<div class="about-right">
+<div class="about-img-wrap">
+<img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=700&q=80" alt="Junior Barber at work" loading="lazy">
+</div>
+<p class="about-bio">Based in Phoenix, AZ — Junior Barber delivers a premium grooming experience that goes beyond a simple haircut. Every appointment is a luxury treatment featuring steamer, hot towel, facial massage, and exclusive masks. With meticulous attention to detail and a passion for the craft, Junior transforms every visit into an experience you'll look forward to.</p>
+<div class="about-badges">
+<span class="badge">VIP Specialist</span>
+<span class="badge">Premium Products</span>
+<span class="badge">Phoenix, AZ</span>
+</div>
+<a href="https://app.barberjuniorphx.com/book/centro" class="arrow-link"><span>Book a Session</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Experience -->
+<section class="experience-section">
+<div class="container">
+<div class="exp-grid">
+<div class="exp-left">
+<span class="section-tag light">The VIP Treatment</span>
+<h2 class="section-title light">An Experience<br><em>Like No Other</em></h2>
+<p>Step into a world of premium grooming. Our VIP services include steamer, hot towel, facial massage, and exclusive masks — all designed to make you look and feel your absolute best. This isn't just a haircut, it's an experience.</p>
+<a href="https://app.barberjuniorphx.com/book/centro" class="btn-primary">Book VIP Service</a>
+</div>
+<div class="exp-right">
+<img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?w=800&q=80" alt="VIP barbershop experience with hot towel treatment" loading="lazy">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Booking Steps & Map -->
+<section class="hours-section">
+<div class="container">
+<div class="hours-grid">
+<div class="hours-left">
+<span class="section-tag">Visit Us</span>
+<h2 class="section-title">By Appointment<br><em>Only</em></h2>
+<div class="hours-steps">
+<div class="hours-step">
+<span class="step-num">01</span>
+<div><h4>Choose Your Service</h4><p>Browse our 8 premium services and pick the one that fits your needs.</p></div>
+</div>
+<div class="hours-step">
+<span class="step-num">02</span>
+<div><h4>Select Your Time</h4><p>Pick an available date and time slot that works for your schedule.</p></div>
+</div>
+<div class="hours-step">
+<span class="step-num">03</span>
+<div><h4>Get Confirmed</h4><p>Receive instant confirmation. Show up and enjoy the experience.</p></div>
+</div>
+</div>
+<a href="https://app.barberjuniorphx.com/book/centro" class="btn-primary">Book Now</a>
+<div class="hours-address">
+<p>📍 Phoenix, AZ</p>
+<p>📞 (602) 517-5995</p>
+</div>
+</div>
+<div class="hours-right">
+<div class="hours-map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3327.5!2d-112.1335!3d33.5225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872b0ef5c1b1b1b1%3A0x1234567890abcdef!2s7106%20N%2035th%20Ave%2C%20Phoenix%2C%20AZ%2085051!5e0!3m2!1sen!2sus!4v1" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Junior Barber location in Phoenix, AZ"></iframe>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+
+<!-- ============================== -->
+<!-- PAGE: CONTACT                  -->
+<!-- ============================== -->
+<main class="page page--contact" id="page-contact">
+<section class="page-hero" data-hero-img="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=1600&q=80">
+<div class="page-hero-bg"></div>
+<div class="page-hero-img"></div>
+<div class="page-hero-overlay"></div>
+<div class="container">
+<span class="section-tag">04 / Contact</span>
+<h2 class="page-hero-title">Let's Get You<br><em>Looking Sharp</em></h2>
+<p class="page-hero-sub">Book your appointment online or reach out directly.</p>
+</div>
+</section>
+
+<section class="contact-section">
+<div class="container">
+<div class="contact-grid">
+<div class="contact-left">
+<p>Ready for the premium experience? Book your appointment online or send us a message. We'll get back to you as soon as possible.</p>
+<div class="contact-info">
+<a href="https://app.barberjuniorphx.com/book/centro">Book Now</a>
+<a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer">@juniorbarber_</a>
+<span>📍 Phoenix, AZ</span>
+<span>📞 (602) 517-5995</span>
+</div>
+<div class="contact-map">
+<div class="hours-map">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3327.5!2d-112.1335!3d33.5225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872b0ef5c1b1b1b1%3A0x1234567890abcdef!2s7106%20N%2035th%20Ave%2C%20Phoenix%2C%20AZ%2085051!5e0!3m2!1sen!2sus!4v1" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Junior Barber location in Phoenix, AZ"></iframe>
+</div>
+</div>
+</div>
+<div class="contact-right">
+<form class="contact-form" id="contactForm">
+<div class="form-group">
+<input type="text" placeholder="Your Name" required aria-label="Your name">
+</div>
+<div class="form-group">
+<input type="email" placeholder="Your Email" required aria-label="Your email">
+</div>
+<div class="form-group">
+<select aria-label="Service">
+<option value="" disabled selected>Select Service</option>
+<option>V.I.P. Service — $80</option>
+<option>V.I.P. Supreme — $100</option>
+<option>Haircut Only — $50</option>
+<option>Haircut &amp; Beard — $70</option>
+<option>Haircut Special — $60</option>
+<option>Beard Supreme — $80</option>
+<option>Kid's Haircut — $45</option>
+<option>Beard Lineup — $40</option>
+</select>
+</div>
+<div class="form-group">
+<textarea placeholder="Your Message" rows="5" required aria-label="Your message"></textarea>
+</div>
+<button type="submit" class="btn-primary">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ============================== -->
+<!-- PAGE: PRODUCTS                 -->
+<!-- ============================== -->
+<main class="page page--products" id="page-products">
+<section class="page-hero" data-hero-img="https://images.unsplash.com/photo-1585751119414-ef2636f8aede?w=1600&q=80">
+<div class="page-hero-bg"></div>
+<div class="page-hero-img"></div>
+<div class="page-hero-overlay"></div>
+<div class="container">
+<span class="section-tag">05 / Shop</span>
+<h2 class="page-hero-title">Premium<br><em>Products</em></h2>
+<p class="page-hero-sub">The same professional-grade products we use in every service — now available for you.</p>
+</div>
+</section>
+
+<section class="products-section">
+<div class="container">
+<div class="products-grid">
+
+<div class="product-card">
+<div class="product-img">
+<img src="https://images.unsplash.com/photo-1585751119414-ef2636f8aede?w=500&q=80" alt="Premium hair pomade" loading="lazy">
+<span class="product-badge">BESTSELLER</span>
+</div>
+<div class="product-info">
+<span class="product-cat">Styling</span>
+<h3>Premium Hair Pomade</h3>
+<p>Strong hold, matte finish. Professional-grade styling for the perfect look all day.</p>
+<div class="product-meta">
+<span class="product-price">$25</span>
+<a href="#" data-page="contact" class="arrow-link nav-page-link"><span>Inquire</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-img">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80" alt="Beard oil" loading="lazy">
+</div>
+<div class="product-info">
+<span class="product-cat">Beard Care</span>
+<h3>Beard Oil</h3>
+<p>Nourishing blend of natural oils. Softens, conditions, and adds a healthy shine to your beard.</p>
+<div class="product-meta">
+<span class="product-price">$20</span>
+<a href="#" data-page="contact" class="arrow-link nav-page-link"><span>Inquire</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-img">
+<img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80" alt="Exfoliating face scrub" loading="lazy">
+</div>
+<div class="product-info">
+<span class="product-cat">Skincare</span>
+<h3>Exfoliating Face Scrub</h3>
+<p>Deep cleansing formula used in our VIP services. Removes dead skin and refreshes your face.</p>
+<div class="product-meta">
+<span class="product-price">$30</span>
+<a href="#" data-page="contact" class="arrow-link nav-page-link"><span>Inquire</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-img">
+<img src="https://images.unsplash.com/photo-1597854710119-ebeab0203c63?w=500&q=80" alt="Aftershave balm" loading="lazy">
+</div>
+<div class="product-info">
+<span class="product-cat">Aftercare</span>
+<h3>Aftershave Balm</h3>
+<p>Soothing, alcohol-free formula. Calms skin after a fresh cut and keeps you feeling smooth.</p>
+<div class="product-meta">
+<span class="product-price">$22</span>
+<a href="#" data-page="contact" class="arrow-link nav-page-link"><span>Inquire</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-img">
+<img src="https://images.unsplash.com/photo-1626808642875-0aa545482dfb?w=500&q=80" alt="Peel-off mask" loading="lazy">
+</div>
+<div class="product-info">
+<span class="product-cat">Skincare</span>
+<h3>Peel-Off Mask</h3>
+<p>The same collagen mask from our VIP treatment. Deep pore cleansing for a refreshed look.</p>
+<div class="product-meta">
+<span class="product-price">$28</span>
+<a href="#" data-page="contact" class="arrow-link nav-page-link"><span>Inquire</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+
+<div class="product-card">
+<div class="product-img">
+<img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&q=80" alt="Hair clay" loading="lazy">
+</div>
+<div class="product-info">
+<span class="product-cat">Styling</span>
+<h3>Matte Hair Clay</h3>
+<p>Medium hold with a natural matte finish. Perfect for textured, effortless styles.</p>
+<div class="product-meta">
+<span class="product-price">$24</span>
+<a href="#" data-page="contact" class="arrow-link nav-page-link"><span>Inquire</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+</div>
+</div>
+</div>
+
+</div>
+<div class="products-note">
+<p>💈 All products are available at the shop during your appointment. Contact us to reserve or ask about availability.</p>
+</div>
+</div>
+</section>
+</main>
+
+<!-- ============================== -->
+<!-- SHARED: Footer & Floating      -->
+<!-- ============================== -->
+<footer class="footer">
+<div class="container">
+<div class="footer-top">
+<div class="footer-brand">
+<span class="logo-label">PREMIUM BARBERSHOP</span>
+<span class="logo-name">JUNIOR BARBER</span>
+</div>
+<div class="footer-links">
+<a href="#" data-page="services" class="nav-page-link">Services</a>
+<a href="#" data-page="gallery" class="nav-page-link">Gallery</a>
+<a href="#" data-page="products" class="nav-page-link">Products</a>
+<a href="#" data-page="about" class="nav-page-link">About</a>
+<a href="#" data-page="contact" class="nav-page-link">Contact</a>
+</div>
+<div class="footer-social">
+<a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+<a href="https://app.barberjuniorphx.com/book/centro" aria-label="Book Online">Book Online</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; 2026 Junior Barber. All rights reserved.</p>
+<p>Designed with ✂️ by <span class="credit-accent">Neser Network</span></p>
+</div>
+</div>
+</footer>
+
+<!-- Floating Buttons -->
+<div class="floating-buttons">
+<a href="https://instagram.com/juniorbarber_" target="_blank" rel="noopener noreferrer" class="ig-float" aria-label="Follow on Instagram">
+<svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+</a>
+<a href="https://wa.me/16025175995?text=Hi%20Junior%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+<svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+</div>
+
+<!-- Benefit Preview Lightbox -->
+<div class="benefit-preview" id="benefitPreview">
+<div class="benefit-preview-inner">
+<button class="benefit-preview-close" id="benefitPreviewClose" aria-label="Close preview">&times;</button>
+<img src="" alt="" id="benefitPreviewImg">
+<span class="benefit-preview-label" id="benefitPreviewLabel"></span>
+</div>
+</div>
+
+<!-- Schema.org LocalBusiness JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Junior Barber",
+  "description": "Premium barbershop experience in Phoenix, AZ. VIP services, hot towel, facial massage, and luxury grooming.",
+  "url": "https://barberjuniorphx.com",
+  "telephone": "+1-602-517-5995",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "7106 N 35th Ave",
+    "addressLocality": "Phoenix",
+    "addressRegion": "AZ",
+    "postalCode": "85051",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.4484,
+    "longitude": -112.0740
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "description": "By appointment only"
+  },
+  "priceRange": "$40 - $100",
+  "sameAs": [
+    "https://instagram.com/juniorbarber_",
+    "https://barberjuniorphx.com"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "39"
+  }
+}
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>
